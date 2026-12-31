@@ -1,0 +1,20 @@
+{
+  "name": "universal-token-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Universal LLM Token Gateway & Management Platform",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "build": "npm --prefix web install && npm --prefix web run build",
+    "dev:web": "npm --prefix web run dev",
+    "mock": "node scripts/mock-upstream.js",
+    "test:smoke": "node scripts/smoke-test.js",
+    "test:extended": "node scripts/smoke-extended.js",
+    "test:portal": "node scripts/portal-test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
